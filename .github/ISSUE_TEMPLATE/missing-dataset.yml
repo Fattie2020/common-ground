@@ -1,0 +1,34 @@
+name: A missing dataset
+description: The city publishes data that Common Ground does not find.
+title: "Missing: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public. Do not put personal data in it:** no names of persons, no contact details, no apartment numbers.
+        If your message is about a person, or about a security fault, write to contact@common-ground.nyc.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the dataset
+      description: The page at NYC Open Data or at another official source.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Which question do you want to answer with it?
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Which column names the place?
+      description: For example a building number, an address or a ZIP code. Leave it empty if you do not know.
+  - type: checkboxes
+    id: personal
+    attributes:
+      label: Personal data
+      options:
+        - label: This issue has no personal data in it.
+          required: true

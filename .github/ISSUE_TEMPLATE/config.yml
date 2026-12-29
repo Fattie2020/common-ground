@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security fault, or an error about a person
+    url: https://github.com/Fattie2020/common-ground/blob/main/SECURITY.md
+    about: Do not open an issue. Write to contact@common-ground.nyc.

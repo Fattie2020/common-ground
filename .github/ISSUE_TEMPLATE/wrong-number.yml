@@ -1,0 +1,47 @@
+name: A wrong number or a wrong join
+description: An answer does not agree with the city's own record.
+title: "Wrong: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public. Do not put personal data in it:** no names of persons, no contact details, no apartment numbers.
+        If the error is about a person, or if it is a security fault, write to contact@common-ground.nyc.
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: A building address, a school, a park or an area.
+    validations:
+      required: true
+  - type: input
+    id: dataset
+    attributes:
+      label: Dataset
+      description: The name or the link of the city dataset, if the answer gave one.
+  - type: textarea
+    id: saw
+    attributes:
+      label: What did you see?
+      description: The number or the record, and the question that you asked.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and why?
+      description: A link to the city's record helps us most.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date of the answer
+      description: City records change each day.
+  - type: checkboxes
+    id: personal
+    attributes:
+      label: Personal data
+      options:
+        - label: This issue has no personal data in it.
+          required: true
